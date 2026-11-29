@@ -19,6 +19,7 @@ pre: " <b> 1.11. </b> "
 | 3 | Built a web ACL with managed rules and a rate-based rule and checked the sampled requests. Read about Firewall Manager | 11/18/2026 | 11/18/2026 | [Firewall Manager Guide](https://docs.aws.amazon.com/waf/latest/developerguide/fwm-chapter.html) |
 | 4 | Cognito: user pools, identity pools, tokens, hosted sign-in | 11/19/2026 | 11/19/2026 | [Cognito Developer Guide](https://docs.aws.amazon.com/cognito/latest/developerguide/what-is-amazon-cognito.html) |
 | 5 | Created a Cognito user pool and signed in through the hosted UI, then drew the layers of defense for a web app | 11/20/2026 | 11/20/2026 | [Cognito Developer Guide](https://docs.aws.amazon.com/cognito/latest/developerguide/what-is-amazon-cognito.html) |
+| 6 | Attended "AWS Student Community Day Vietnam 2026" (morning) | 11/21/2026 | 11/21/2026 | [Event 4 report](../../4-eventparticipated/4.4-event4/) |
 
 ### Week 11 Achievements:
 
@@ -27,3 +28,4 @@ pre: " <b> 1.11. </b> "
 * Firewall Manager is what you use to apply the same security rules across many accounts.
 * Created a Cognito user pool and tested sign-up and sign-in. The key point: user pools handle login, identity pools hand out AWS credentials.
 * Drew a layered security picture for a web app: IAM, WAF, Cognito, KMS and logging, each covering a different layer.
+* At AWS Student Community Day on Saturday, the expert talk on enterprise cloud security and the student speakers gave me ideas for checking and presenting our LogSentinel project.
