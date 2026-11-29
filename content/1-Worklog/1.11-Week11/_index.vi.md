@@ -8,18 +8,17 @@ pre: " <b> 1.11. </b> "
 
 ### Mục tiêu tuần 11:
 
-* Bảo vệ ứng dụng web và quản lý đăng nhập người dùng với WAF & Shield, Firewall Manager và Cognito.
-* Kiểm soát chi phí AWS, đánh giá kiến trúc theo best practice và tổng kết kỳ thực tập.
+* Học cách bảo vệ ứng dụng web và quản lý đăng nhập người dùng trên AWS.
+* Thực hành AWS WAF & Shield, Firewall Manager và Amazon Cognito.
 
 ### Các công việc cần triển khai trong tuần này:
 
 | Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
 | --- | --------- | ------------ | --------------- | -------------- |
-| 2 | AWS WAF (web ACL, managed rule group, rate-based rule) và Shield Standard so với Advanced. Tạo web ACL với managed rule và rate-based rule, xem sampled request | 23/11/2026 | 23/11/2026 | [AWS WAF Developer Guide](https://docs.aws.amazon.com/waf/latest/developerguide/what-is-aws-waf.html) |
-| 3 | Đọc về Firewall Manager. Cognito: user pool, identity pool, token; tạo user pool và đăng nhập qua hosted UI | 24/11/2026 | 24/11/2026 | [Firewall Manager Guide](https://docs.aws.amazon.com/waf/latest/developerguide/fwm-chapter.html), [Cognito Developer Guide](https://docs.aws.amazon.com/cognito/latest/developerguide/what-is-amazon-cognito.html) |
-| 4 | Billing and Cost Management: Cost Explorer, Budgets, cost allocation tag. Đặt budget hằng tháng có cảnh báo email và xem lại chi phí của mình | 25/11/2026 | 25/11/2026 | [Billing User Guide](https://docs.aws.amazon.com/cost-management/latest/userguide/what-is-costmanagement.html) |
-| 5 | Các nhóm kiểm tra của Trusted Advisor và Well-Architected Framework. Tạo workload trong Well-Architected Tool và trả lời phần câu hỏi bảo mật | 26/11/2026 | 26/11/2026 | [Trusted Advisor Guide](https://docs.aws.amazon.com/awssupport/latest/user/trusted-advisor.html), [Well-Architected Tool Guide](https://docs.aws.amazon.com/wellarchitected/latest/userguide/intro.html) |
-| 6 | Ngày cuối: ôn lại 11 tuần, xóa hết tài nguyên thử nghiệm còn sót và hoàn thiện worklog | 27/11/2026 | 27/11/2026 | [Well-Architected Tool Guide](https://docs.aws.amazon.com/wellarchitected/latest/userguide/intro.html) |
+| 2 | AWS WAF: web ACL, managed rule group, rate-based rule. Đọc thêm về Shield Standard so với Advanced | 17/11/2026 | 17/11/2026 | [AWS WAF Developer Guide](https://docs.aws.amazon.com/waf/latest/developerguide/what-is-aws-waf.html) |
+| 3 | Tạo web ACL với managed rule và rate-based rule, xem sampled request. Đọc về Firewall Manager | 18/11/2026 | 18/11/2026 | [Firewall Manager Guide](https://docs.aws.amazon.com/waf/latest/developerguide/fwm-chapter.html) |
+| 4 | Cognito: user pool, identity pool, token, hosted sign-in | 19/11/2026 | 19/11/2026 | [Cognito Developer Guide](https://docs.aws.amazon.com/cognito/latest/developerguide/what-is-amazon-cognito.html) |
+| 5 | Tạo Cognito user pool và đăng nhập qua hosted UI, sau đó vẽ các lớp phòng thủ cho một ứng dụng web | 20/11/2026 | 20/11/2026 | [Cognito Developer Guide](https://docs.aws.amazon.com/cognito/latest/developerguide/what-is-amazon-cognito.html) |
 
 ### Kết quả đạt được tuần 11:
 
@@ -27,6 +26,4 @@ pre: " <b> 1.11. </b> "
 * Tạo web ACL với managed rule group và rate-based rule, sau đó xem request nào bị chặn, request nào được cho qua.
 * Firewall Manager dùng khi cần áp cùng một bộ luật bảo mật cho nhiều tài khoản.
 * Tạo Cognito user pool, thử đăng ký và đăng nhập. Điểm cần nhớ: user pool lo việc đăng nhập, identity pool cấp AWS credential.
-* Đặt budget hằng tháng có cảnh báo email, dùng Cost Explorer và tag để biết tiền đang tiêu vào đâu.
-* Xem các kiểm tra của Trusted Advisor và đánh giá một workload theo trụ cột Security trong Well-Architected Tool.
-* Hoàn thành lộ trình 11 tuần, từ compute, storage cơ bản đến định danh, giám sát, bảo mật và chi phí. Dọn sạch tài nguyên thử nghiệm để không còn gì bị tính phí sau kỳ thực tập.
+* Vẽ mô hình bảo mật nhiều lớp cho ứng dụng web: IAM, WAF, Cognito, KMS và log, mỗi thứ lo một lớp.

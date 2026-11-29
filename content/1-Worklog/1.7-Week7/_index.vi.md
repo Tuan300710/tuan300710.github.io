@@ -15,11 +15,11 @@ pre: " <b> 1.7. </b> "
 
 | Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
 | --- | --------- | ------------ | --------------- | -------------- |
-| 2 | Các khái niệm CloudFormation: template, stack, parameter, output, change set | 26/10/2026 | 26/10/2026 | [CloudFormation User Guide](https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/Welcome.html) |
-| 3 | Viết template YAML cho một S3 bucket và một EC2 instance, rồi tạo, cập nhật và xóa stack | 27/10/2026 | 27/10/2026 | [CloudFormation User Guide](https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/Welcome.html) |
-| 4 | Tổng quan Systems Manager: Session Manager, Run Command, Parameter Store, Patch Manager | 28/10/2026 | 28/10/2026 | [Systems Manager User Guide](https://docs.aws.amazon.com/systems-manager/latest/userguide/what-is-systems-manager.html) |
-| 5 | Kết nối EC2 bằng Session Manager (không cần SSH), lưu một giá trị vào Parameter Store và chạy lệnh trên nhiều instance | 29/10/2026 | 29/10/2026 | [Systems Manager User Guide](https://docs.aws.amazon.com/systems-manager/latest/userguide/what-is-systems-manager.html) |
-| 6 | EC2 Auto Scaling: launch template, Auto Scaling group, scaling policy; thử target tracking policy | 30/10/2026 | 30/10/2026 | [EC2 Auto Scaling User Guide](https://docs.aws.amazon.com/autoscaling/ec2/userguide/what-is-amazon-ec2-auto-scaling.html) |
+| 2 | Các khái niệm CloudFormation: template, stack, parameter, output, change set | 22/10/2026 | 22/10/2026 | [CloudFormation User Guide](https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/Welcome.html) |
+| 3 | Viết template YAML cho một S3 bucket và một EC2 instance, rồi tạo, cập nhật và xóa stack | 23/10/2026 | 23/10/2026 | [CloudFormation User Guide](https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/Welcome.html) |
+| 4 | Tổng quan Systems Manager: Session Manager, Run Command, Parameter Store, Patch Manager | 26/10/2026 | 26/10/2026 | [Systems Manager User Guide](https://docs.aws.amazon.com/systems-manager/latest/userguide/what-is-systems-manager.html) |
+| 5 | Kết nối EC2 bằng Session Manager (không cần SSH), lưu một giá trị vào Parameter Store và chạy lệnh trên nhiều instance | 27/10/2026 | 27/10/2026 | [Systems Manager User Guide](https://docs.aws.amazon.com/systems-manager/latest/userguide/what-is-systems-manager.html) |
+| 6 | EC2 Auto Scaling: launch template, Auto Scaling group, scaling policy; thử target tracking policy | 28/10/2026 | 28/10/2026 | [EC2 Auto Scaling User Guide](https://docs.aws.amazon.com/autoscaling/ec2/userguide/what-is-amazon-ec2-auto-scaling.html) |
 
 ### Kết quả đạt được tuần 7:
 

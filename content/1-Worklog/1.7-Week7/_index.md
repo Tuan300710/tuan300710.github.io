@@ -15,11 +15,11 @@ pre: " <b> 1.7. </b> "
 
 | Day | Task | Start Date | Completion Date | Reference Material |
 | --- | ---- | ---------- | --------------- | ------------------ |
-| 2 | CloudFormation concepts: templates, stacks, parameters, outputs, change sets | 10/26/2026 | 10/26/2026 | [CloudFormation User Guide](https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/Welcome.html) |
-| 3 | Wrote a YAML template for an S3 bucket and an EC2 instance, then created, updated and deleted the stack | 10/27/2026 | 10/27/2026 | [CloudFormation User Guide](https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/Welcome.html) |
-| 4 | Systems Manager overview: Session Manager, Run Command, Parameter Store, Patch Manager | 10/28/2026 | 10/28/2026 | [Systems Manager User Guide](https://docs.aws.amazon.com/systems-manager/latest/userguide/what-is-systems-manager.html) |
-| 5 | Connected to EC2 with Session Manager (no SSH), saved a value in Parameter Store and ran a command on several instances | 10/29/2026 | 10/29/2026 | [Systems Manager User Guide](https://docs.aws.amazon.com/systems-manager/latest/userguide/what-is-systems-manager.html) |
-| 6 | EC2 Auto Scaling: launch templates, groups, scaling policies; tried a target tracking policy | 10/30/2026 | 10/30/2026 | [EC2 Auto Scaling User Guide](https://docs.aws.amazon.com/autoscaling/ec2/userguide/what-is-amazon-ec2-auto-scaling.html) |
+| 2 | CloudFormation concepts: templates, stacks, parameters, outputs, change sets | 10/22/2026 | 10/22/2026 | [CloudFormation User Guide](https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/Welcome.html) |
+| 3 | Wrote a YAML template for an S3 bucket and an EC2 instance, then created, updated and deleted the stack | 10/23/2026 | 10/23/2026 | [CloudFormation User Guide](https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/Welcome.html) |
+| 4 | Systems Manager overview: Session Manager, Run Command, Parameter Store, Patch Manager | 10/26/2026 | 10/26/2026 | [Systems Manager User Guide](https://docs.aws.amazon.com/systems-manager/latest/userguide/what-is-systems-manager.html) |
+| 5 | Connected to EC2 with Session Manager (no SSH), saved a value in Parameter Store and ran a command on several instances | 10/27/2026 | 10/27/2026 | [Systems Manager User Guide](https://docs.aws.amazon.com/systems-manager/latest/userguide/what-is-systems-manager.html) |
+| 6 | EC2 Auto Scaling: launch templates, groups, scaling policies; tried a target tracking policy | 10/28/2026 | 10/28/2026 | [EC2 Auto Scaling User Guide](https://docs.aws.amazon.com/autoscaling/ec2/userguide/what-is-amazon-ec2-auto-scaling.html) |
 
 ### Week 7 Achievements:
 

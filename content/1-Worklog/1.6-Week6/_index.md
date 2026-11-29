@@ -15,10 +15,10 @@ pre: " <b> 1.6. </b> "
 
 | Day | Task | Start Date | Completion Date | Reference Material |
 | --- | ---- | ---------- | --------------- | ------------------ |
-| 2 | CloudWatch basics (metrics, logs, alarms, dashboards). Set up a CPU alarm on an EC2 instance that sends an email through SNS | 10/19/2026 | 10/19/2026 | [CloudWatch User Guide](https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/WhatIsCloudWatch.html), [Alarm that sends email](https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/ConsoleAlarms.html) |
-| 3 | Read about CloudTrail: management events, trails, event history. Created a trail that writes logs to an S3 bucket | 10/20/2026 | 10/20/2026 | [CloudTrail User Guide](https://docs.aws.amazon.com/awscloudtrail/latest/userguide/cloudtrail-user-guide.html) |
-| 4 | AWS Config: configuration items, rules and compliance. Turned it on and added a few managed rules | 10/21/2026 | 10/21/2026 | [AWS Config Developer Guide](https://docs.aws.amazon.com/config/latest/developerguide/WhatIsConfig.html) |
-| 5 | Small exercise: traced an IAM change with CloudTrail and CloudWatch Logs Insights, then wrote notes comparing the three services | 10/22/2026 | 10/23/2026 | [Analyzing log data with Logs Insights](https://docs.aws.amazon.com/AmazonCloudWatch/latest/logs/AnalyzingLogData.html) |
+| 2 | CloudWatch basics (metrics, logs, alarms, dashboards). Set up a CPU alarm on an EC2 instance that sends an email through SNS | 10/16/2026 | 10/16/2026 | [CloudWatch User Guide](https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/WhatIsCloudWatch.html), [Alarm that sends email](https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/ConsoleAlarms.html) |
+| 3 | Read about CloudTrail: management events, trails, event history. Created a trail that writes logs to an S3 bucket | 10/19/2026 | 10/19/2026 | [CloudTrail User Guide](https://docs.aws.amazon.com/awscloudtrail/latest/userguide/cloudtrail-user-guide.html) |
+| 4 | AWS Config: configuration items, rules and compliance. Turned it on and added a few managed rules | 10/20/2026 | 10/20/2026 | [AWS Config Developer Guide](https://docs.aws.amazon.com/config/latest/developerguide/WhatIsConfig.html) |
+| 5 | Small exercise: traced an IAM change with CloudTrail and CloudWatch Logs Insights, then wrote notes comparing the three services | 10/21/2026 | 10/21/2026 | [Analyzing log data with Logs Insights](https://docs.aws.amazon.com/AmazonCloudWatch/latest/logs/AnalyzingLogData.html) |
 
 ### Week 6 Achievements:
 

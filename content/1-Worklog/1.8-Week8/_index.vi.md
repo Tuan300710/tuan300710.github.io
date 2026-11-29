@@ -15,10 +15,10 @@ pre: " <b> 1.8. </b> "
 
 | Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
 | --- | --------- | ------------ | --------------- | -------------- |
-| 2 | GuardDuty: nguồn dữ liệu, loại finding, mức độ nghiêm trọng. Bật GuardDuty và tạo sample finding | 02/11/2026 | 02/11/2026 | [GuardDuty User Guide](https://docs.aws.amazon.com/guardduty/latest/ug/what-is-guardduty.html) |
-| 3 | Amazon Inspector: quét EC2, ECR và Lambda, finding về lỗ hổng và risk score | 03/11/2026 | 03/11/2026 | [Inspector User Guide](https://docs.aws.amazon.com/inspector/latest/user/what-is-inspector.html) |
-| 4 | Security Hub: tổng hợp finding, security standard và security score; bật Security Hub trong tài khoản | 04/11/2026 | 04/11/2026 | [Security Hub User Guide](https://docs.aws.amazon.com/securityhub/latest/userguide/what-is-securityhub.html) |
-| 5 | Đẩy finding của GuardDuty và Inspector vào Security Hub, rồi dựng cảnh báo bằng EventBridge và SNS | 05/11/2026 | 06/11/2026 | [Security Hub User Guide](https://docs.aws.amazon.com/securityhub/latest/userguide/what-is-securityhub.html) |
+| 2 | GuardDuty: nguồn dữ liệu, loại finding, mức độ nghiêm trọng. Bật GuardDuty và tạo sample finding | 29/10/2026 | 29/10/2026 | [GuardDuty User Guide](https://docs.aws.amazon.com/guardduty/latest/ug/what-is-guardduty.html) |
+| 3 | Amazon Inspector: quét EC2, ECR và Lambda, finding về lỗ hổng và risk score | 30/10/2026 | 30/10/2026 | [Inspector User Guide](https://docs.aws.amazon.com/inspector/latest/user/what-is-inspector.html) |
+| 4 | Security Hub: tổng hợp finding, security standard và security score; bật Security Hub trong tài khoản | 02/11/2026 | 02/11/2026 | [Security Hub User Guide](https://docs.aws.amazon.com/securityhub/latest/userguide/what-is-securityhub.html) |
+| 5 | Đẩy finding của GuardDuty và Inspector vào Security Hub, rồi dựng cảnh báo bằng EventBridge và SNS | 03/11/2026 | 03/11/2026 | [Security Hub User Guide](https://docs.aws.amazon.com/securityhub/latest/userguide/what-is-securityhub.html) |
 
 ### Kết quả đạt được tuần 8:
 

@@ -6,7 +6,7 @@ chapter: false
 pre: " <b> 1. </b> "
 ---
 
-During the 11-week internship (14/09/2026 – 27/11/2026) in the Workforce Bootcamp - First Cloud AI Journey program, the learning path covered fundamental to advanced AWS cloud services, focusing on compute, storage, databases, networking, monitoring, security, infrastructure as code, and cost optimization.
+During the 12-week internship (14/09/2026 – 27/11/2026) in the Workforce Bootcamp - First Cloud AI Journey program, the learning path covered fundamental to advanced AWS cloud services, focusing on compute, storage, databases, networking, monitoring, security, infrastructure as code, and cost optimization.
 
 The weekly progress and accomplishments are detailed below:
 
@@ -20,4 +20,5 @@ The weekly progress and accomplishments are detailed below:
 * **Week 8:** [Threat Detection & Vulnerability Management: GuardDuty, Inspector & Security Hub](1.8-week8/)
 * **Week 9:** [Security Investigation & Data Protection: Security Lake, Detective & Macie](1.9-week9/)
 * **Week 10:** [Encryption & Secrets Management: AWS KMS, Secrets Manager & ACM](1.10-week10/)
-* **Week 11:** [Application Security & Cost Optimization: AWS WAF, Shield, Cognito, Billing & Well-Architected Tool](1.11-week11/)
+* **Week 11:** [Application Security & Identity: AWS WAF, Shield, Firewall Manager & Cognito](1.11-week11/)
+* **Week 12:** [Cost Optimization & Well-Architected Review: Billing, Trusted Advisor & Well-Architected Tool](1.12-week12/)

@@ -15,10 +15,10 @@ pre: " <b> 1.8. </b> "
 
 | Day | Task | Start Date | Completion Date | Reference Material |
 | --- | ---- | ---------- | --------------- | ------------------ |
-| 2 | GuardDuty: data sources, finding types, severity levels. Turned it on and generated sample findings | 11/02/2026 | 11/02/2026 | [GuardDuty User Guide](https://docs.aws.amazon.com/guardduty/latest/ug/what-is-guardduty.html) |
-| 3 | Amazon Inspector: scanning EC2, ECR and Lambda, vulnerability findings and risk scores | 11/03/2026 | 11/03/2026 | [Inspector User Guide](https://docs.aws.amazon.com/inspector/latest/user/what-is-inspector.html) |
-| 4 | Security Hub: aggregated findings, security standards and the security score; enabled it in my account | 11/04/2026 | 11/04/2026 | [Security Hub User Guide](https://docs.aws.amazon.com/securityhub/latest/userguide/what-is-securityhub.html) |
-| 5 | Sent GuardDuty and Inspector findings to Security Hub, then built an alert with EventBridge and SNS | 11/05/2026 | 11/06/2026 | [Security Hub User Guide](https://docs.aws.amazon.com/securityhub/latest/userguide/what-is-securityhub.html) |
+| 2 | GuardDuty: data sources, finding types, severity levels. Turned it on and generated sample findings | 10/29/2026 | 10/29/2026 | [GuardDuty User Guide](https://docs.aws.amazon.com/guardduty/latest/ug/what-is-guardduty.html) |
+| 3 | Amazon Inspector: scanning EC2, ECR and Lambda, vulnerability findings and risk scores | 10/30/2026 | 10/30/2026 | [Inspector User Guide](https://docs.aws.amazon.com/inspector/latest/user/what-is-inspector.html) |
+| 4 | Security Hub: aggregated findings, security standards and the security score; enabled it in my account | 11/02/2026 | 11/02/2026 | [Security Hub User Guide](https://docs.aws.amazon.com/securityhub/latest/userguide/what-is-securityhub.html) |
+| 5 | Sent GuardDuty and Inspector findings to Security Hub, then built an alert with EventBridge and SNS | 11/03/2026 | 11/03/2026 | [Security Hub User Guide](https://docs.aws.amazon.com/securityhub/latest/userguide/what-is-securityhub.html) |
 
 ### Week 8 Achievements:
 

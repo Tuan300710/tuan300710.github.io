@@ -15,11 +15,11 @@ pre: " <b> 1.5. </b> "
 
 | Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
 | --- | --------- | ------------ | --------------- | -------------- |
-| 2 | Lý thuyết RDS và Aurora: engine, Multi-AZ, read replica, backup, parameter group | 12/10/2026 | 12/10/2026 | [RDS User Guide](https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/Welcome.html) |
-| 3 | Tạo MySQL instance trên RDS, chỉ cho security group của EC2 truy cập, kết nối từ EC2 và tạo snapshot | 13/10/2026 | 13/10/2026 | [Get started with RDS](https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/CHAP_GettingStarted.html) |
-| 4 | DynamoDB: table, partition key và sort key, capacity mode, index | 14/10/2026 | 14/10/2026 | [DynamoDB Developer Guide](https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/Introduction.html) |
-| 5 | Tạo table DynamoDB, thêm và truy vấn item bằng console và CLI, sau đó thêm secondary index | 15/10/2026 | 15/10/2026 | [DynamoDB Developer Guide](https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/getting-started-step-1.html) |
-| 6 | ElastiCache và các mô hình caching thường gặp; so sánh ba dịch vụ và xóa hết database đã tạo trong tuần | 16/10/2026 | 16/10/2026 | [ElastiCache User Guide](https://docs.aws.amazon.com/AmazonElastiCache/latest/dg/WhatIs.html) |
+| 2 | Lý thuyết RDS và Aurora: engine, Multi-AZ, read replica, backup, parameter group | 09/10/2026 | 09/10/2026 | [RDS User Guide](https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/Welcome.html) |
+| 3 | Tạo MySQL instance trên RDS, chỉ cho security group của EC2 truy cập, kết nối từ EC2 và tạo snapshot | 12/10/2026 | 12/10/2026 | [Get started with RDS](https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/CHAP_GettingStarted.html) |
+| 4 | DynamoDB: table, partition key và sort key, capacity mode, index | 13/10/2026 | 13/10/2026 | [DynamoDB Developer Guide](https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/Introduction.html) |
+| 5 | Tạo table DynamoDB, thêm và truy vấn item bằng console và CLI, sau đó thêm secondary index | 14/10/2026 | 14/10/2026 | [DynamoDB Developer Guide](https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/getting-started-step-1.html) |
+| 6 | ElastiCache và các mô hình caching thường gặp; so sánh ba dịch vụ và xóa hết database đã tạo trong tuần | 15/10/2026 | 15/10/2026 | [ElastiCache User Guide](https://docs.aws.amazon.com/AmazonElastiCache/latest/dg/WhatIs.html) |
 
 ### Kết quả đạt được tuần 5:
 

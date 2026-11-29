@@ -15,10 +15,10 @@ pre: " <b> 1.6. </b> "
 
 | Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
 | --- | --------- | ------------ | --------------- | -------------- |
-| 2 | Học CloudWatch cơ bản (metric, log, alarm, dashboard). Tạo alarm CPU cho EC2, gửi email qua SNS khi vượt ngưỡng | 19/10/2026 | 19/10/2026 | [CloudWatch User Guide](https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/WhatIsCloudWatch.html), [Alarm that sends email](https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/ConsoleAlarms.html) |
-| 3 | Đọc về CloudTrail: management event, trail, event history. Tạo một trail ghi log về S3 bucket | 20/10/2026 | 20/10/2026 | [CloudTrail User Guide](https://docs.aws.amazon.com/awscloudtrail/latest/userguide/cloudtrail-user-guide.html) |
-| 4 | Tìm hiểu AWS Config: configuration item, rule, compliance. Bật Config và thêm vài managed rule | 21/10/2026 | 21/10/2026 | [AWS Config Developer Guide](https://docs.aws.amazon.com/config/latest/developerguide/WhatIsConfig.html) |
-| 5 | Bài tập nhỏ: lần lại một thay đổi IAM bằng CloudTrail và CloudWatch Logs Insights, sau đó ghi chú so sánh ba dịch vụ | 22/10/2026 | 23/10/2026 | [Analyzing log data with Logs Insights](https://docs.aws.amazon.com/AmazonCloudWatch/latest/logs/AnalyzingLogData.html) |
+| 2 | Học CloudWatch cơ bản (metric, log, alarm, dashboard). Tạo alarm CPU cho EC2, gửi email qua SNS khi vượt ngưỡng | 16/10/2026 | 16/10/2026 | [CloudWatch User Guide](https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/WhatIsCloudWatch.html), [Alarm that sends email](https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/ConsoleAlarms.html) |
+| 3 | Đọc về CloudTrail: management event, trail, event history. Tạo một trail ghi log về S3 bucket | 19/10/2026 | 19/10/2026 | [CloudTrail User Guide](https://docs.aws.amazon.com/awscloudtrail/latest/userguide/cloudtrail-user-guide.html) |
+| 4 | Tìm hiểu AWS Config: configuration item, rule, compliance. Bật Config và thêm vài managed rule | 20/10/2026 | 20/10/2026 | [AWS Config Developer Guide](https://docs.aws.amazon.com/config/latest/developerguide/WhatIsConfig.html) |
+| 5 | Bài tập nhỏ: lần lại một thay đổi IAM bằng CloudTrail và CloudWatch Logs Insights, sau đó ghi chú so sánh ba dịch vụ | 21/10/2026 | 21/10/2026 | [Analyzing log data with Logs Insights](https://docs.aws.amazon.com/AmazonCloudWatch/latest/logs/AnalyzingLogData.html) |
 
 ### Kết quả đạt được tuần 6:
 

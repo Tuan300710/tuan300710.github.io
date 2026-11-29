@@ -6,7 +6,7 @@ chapter: false
 pre: " <b> 1. </b> "
 ---
 
-Trong suốt 11 tuần thực tập (14/09/2026 – 27/11/2026) tại chương trình Workforce Bootcamp - First Cloud AI Journey, nội dung học tập và thực hành bao quát từ các dịch vụ AWS cơ bản đến nâng cao, tập trung vào hạ tầng tính toán, lưu trữ, cơ sở dữ liệu, giám sát vận hành, an toàn thông tin (Security), tự động hóa hạ tầng (IaC) và tối ưu hóa chi phí.
+Trong suốt 12 tuần thực tập (14/09/2026 – 27/11/2026) tại chương trình Workforce Bootcamp - First Cloud AI Journey, nội dung học tập và thực hành bao quát từ các dịch vụ AWS cơ bản đến nâng cao, tập trung vào hạ tầng tính toán, lưu trữ, cơ sở dữ liệu, giám sát vận hành, an toàn thông tin (Security), tự động hóa hạ tầng (IaC) và tối ưu hóa chi phí.
 
 Chi tiết nhật ký công việc theo từng tuần như sau:
 
@@ -20,4 +20,5 @@ Chi tiết nhật ký công việc theo từng tuần như sau:
 * **Tuần 8:** [Phát hiện mối đe dọa và quản lý lỗ hổng: GuardDuty, Inspector & Security Hub](1.8-week8/)
 * **Tuần 9:** [Điều tra an ninh và bảo vệ dữ liệu: Security Lake, Detective & Macie](1.9-week9/)
 * **Tuần 10:** [Mã hóa và quản lý bí mật: AWS KMS, Secrets Manager & ACM](1.10-week10/)
-* **Tuần 11:** [Bảo mật ứng dụng và tối ưu chi phí: AWS WAF, Shield, Cognito, Billing & Well-Architected Tool](1.11-week11/)
+* **Tuần 11:** [Bảo vệ ứng dụng web và định danh: AWS WAF, Shield, Firewall Manager & Cognito](1.11-week11/)
+* **Tuần 12:** [Tối ưu chi phí và đánh giá kiến trúc: Billing, Trusted Advisor & Well-Architected Tool](1.12-week12/)
