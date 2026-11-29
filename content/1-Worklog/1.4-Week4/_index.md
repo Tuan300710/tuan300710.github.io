@@ -1,57 +1,30 @@
 ---
 title: "Week 4 Worklog"
 date: 2024-01-01
-weight: 1
+weight: 4
 chapter: false
 pre: " <b> 1.4. </b> "
 ---
-{{% notice warning %}} 
-⚠️ **Note:** The following information is for reference purposes only. Please **do not copy verbatim** for your own report, including this warning.
-{{% /notice %}}
-
 
 ### Week 4 Objectives:
 
-* Connect and get acquainted with members of First Cloud AI Journey.
-* Understand basic AWS services, how to use the console & CLI.
+* Look at compute options beyond EC2: serverless functions, simple hosting and managed application platforms.
+* Deploy something small with Lambda, Lightsail and Elastic Beanstalk to compare them in practice.
 
 ### Tasks to be carried out this week:
-| Day | Task                                                                                                                                                                                                   | Start Date | Completion Date | Reference Material                        |
-| --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ---------- | --------------- | ----------------------------------------- |
-| 2   | - Get acquainted with FCAJ members <br> - Read and take note of internship unit rules and regulations                                                                                                   | 08/11/2025 | 08/11/2025      |
-| 3   | - Learn about AWS and its types of services <br>&emsp; + Compute <br>&emsp; + Storage <br>&emsp; + Networking <br>&emsp; + Database <br>&emsp; + ... <br>                                              | 08/12/2025 | 08/12/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 4   | - Create AWS Free Tier account <br> - Learn about AWS Console & AWS CLI <br> - **Practice:** <br>&emsp; + Create AWS account <br>&emsp; + Install & configure AWS CLI <br> &emsp; + How to use AWS CLI | 08/13/2025 | 08/13/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 5   | - Learn basic EC2: <br>&emsp; + Instance types <br>&emsp; + AMI <br>&emsp; + EBS <br>&emsp; + ... <br> - SSH connection methods to EC2 <br> - Learn about Elastic IP   <br>                            | 08/14/2025 | 08/15/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 6   | - **Practice:** <br>&emsp; + Launch an EC2 instance <br>&emsp; + Connect via SSH <br>&emsp; + Attach an EBS volume                                                                                     | 08/15/2025 | 08/15/2025      | <https://cloudjourney.awsstudygroup.com/> |
 
+| Day | Task | Start Date | Completion Date | Reference Material |
+| --- | ---- | ---------- | --------------- | ------------------ |
+| 2 | How Lambda works: execution model, triggers, memory and timeout, execution role, pricing | 10/05/2026 | 10/05/2026 | [Lambda Developer Guide](https://docs.aws.amazon.com/lambda/latest/dg/welcome.html) |
+| 3 | Wrote a small Python function, tested it, hooked it to an S3 upload event and checked the logs | 10/06/2026 | 10/06/2026 | [Lambda S3 trigger tutorial](https://docs.aws.amazon.com/lambda/latest/dg/with-s3-example.html) |
+| 4 | Read about Lightsail (instances, blueprints, static IP, firewall) and Elastic Beanstalk (applications, environments, deployment policies) | 10/07/2026 | 10/07/2026 | [Lightsail User Guide](https://docs.aws.amazon.com/lightsail/latest/userguide/what-is-amazon-lightsail.html), [Elastic Beanstalk Developer Guide](https://docs.aws.amazon.com/elasticbeanstalk/latest/dg/Welcome.html) |
+| 5 | Deployed a sample web app on both Lightsail and Elastic Beanstalk, then compared EC2, Lambda, Lightsail and Beanstalk | 10/08/2026 | 10/09/2026 | [Elastic Beanstalk Developer Guide](https://docs.aws.amazon.com/elasticbeanstalk/latest/dg/Welcome.html) |
 
 ### Week 4 Achievements:
 
-* Understood what AWS is and mastered the basic service groups: 
-  * Compute
-  * Storage
-  * Networking 
-  * Database
-  * ...
-
-* Successfully created and configured an AWS Free Tier account.
-
-* Became familiar with the AWS Management Console and learned how to find, access, and use services via the web interface.
-
-* Installed and configured AWS CLI on the computer, including:
-  * Access Key
-  * Secret Key
-  * Default Region
-  * ...
-
-* Used AWS CLI to perform basic operations such as:
-
-  * Check account & configuration information
-  * Retrieve the list of regions
-  * View EC2 service
-  * Create and manage key pairs
-  * Check information about running services
-  * ...
-
-* Acquired the ability to connect between the web interface and CLI to manage AWS resources in parallel.
-* ...
+* Understood when Lambda makes more sense than EC2: short, event-driven tasks where you do not want to manage a server.
+* Created Lambda functions with their own execution role and tuned memory, timeout and environment variables.
+* An S3 upload now triggers my function, and the result shows up in the logs.
+* Launched a Lightsail instance with a static IP and its own firewall rules. It is the simplest option for a small site.
+* Deployed the sample app with Elastic Beanstalk and saw how it handles environments and deployment policies for you.
+* My rough comparison: EC2 gives the most control, Lightsail is the simplest, Beanstalk deploys the app for you, and Lambda needs no server at all but has time and memory limits.

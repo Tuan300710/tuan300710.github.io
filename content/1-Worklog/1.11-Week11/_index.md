@@ -1,57 +1,32 @@
 ---
 title: "Week 11 Worklog"
 date: 2024-01-01
-weight: 2
+weight: 11
 chapter: false
 pre: " <b> 1.11. </b> "
 ---
-{{% notice warning %}} 
-⚠️ **Note:** The following information is for reference purposes only. Please **do not copy verbatim** for your own report, including this warning.
-{{% /notice %}}
-
 
 ### Week 11 Objectives:
 
-* Connect and get acquainted with members of First Cloud AI Journey.
-* Understand basic AWS services, how to use the console & CLI.
+* Protect a web application and manage user sign-in with WAF & Shield, Firewall Manager and Cognito.
+* Keep AWS costs under control and review an architecture against best practices, then wrap up the internship.
 
 ### Tasks to be carried out this week:
-| Day | Task                                                                                                                                                                                                   | Start Date | Completion Date | Reference Material                        |
-| --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ---------- | --------------- | ----------------------------------------- |
-| 2   | - Get acquainted with FCAJ members <br> - Read and take note of internship unit rules and regulations                                                                                                   | 08/11/2025 | 08/11/2025      |
-| 3   | - Learn about AWS and its types of services <br>&emsp; + Compute <br>&emsp; + Storage <br>&emsp; + Networking <br>&emsp; + Database <br>&emsp; + ... <br>                                              | 08/12/2025 | 08/12/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 4   | - Create AWS Free Tier account <br> - Learn about AWS Console & AWS CLI <br> - **Practice:** <br>&emsp; + Create AWS account <br>&emsp; + Install & configure AWS CLI <br> &emsp; + How to use AWS CLI | 08/13/2025 | 08/13/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 5   | - Learn basic EC2: <br>&emsp; + Instance types <br>&emsp; + AMI <br>&emsp; + EBS <br>&emsp; + ... <br> - SSH connection methods to EC2 <br> - Learn about Elastic IP   <br>                            | 08/14/2025 | 08/15/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 6   | - **Practice:** <br>&emsp; + Launch an EC2 instance <br>&emsp; + Connect via SSH <br>&emsp; + Attach an EBS volume                                                                                     | 08/15/2025 | 08/15/2025      | <https://cloudjourney.awsstudygroup.com/> |
 
+| Day | Task | Start Date | Completion Date | Reference Material |
+| --- | ---- | ---------- | --------------- | ------------------ |
+| 2 | AWS WAF (web ACLs, managed rule groups, rate-based rules) and Shield Standard vs Advanced. Built a web ACL with managed rules and a rate-based rule and checked the sampled requests | 11/23/2026 | 11/23/2026 | [AWS WAF Developer Guide](https://docs.aws.amazon.com/waf/latest/developerguide/what-is-aws-waf.html) |
+| 3 | Read about Firewall Manager. Cognito: user pools, identity pools, tokens; created a user pool and signed in through the hosted UI | 11/24/2026 | 11/24/2026 | [Firewall Manager Guide](https://docs.aws.amazon.com/waf/latest/developerguide/fwm-chapter.html), [Cognito Developer Guide](https://docs.aws.amazon.com/cognito/latest/developerguide/what-is-amazon-cognito.html) |
+| 4 | Billing and Cost Management: Cost Explorer, Budgets, cost allocation tags. Set up a monthly budget with email alerts and checked my spending | 11/25/2026 | 11/25/2026 | [Billing User Guide](https://docs.aws.amazon.com/cost-management/latest/userguide/what-is-costmanagement.html) |
+| 5 | Trusted Advisor checks and the Well-Architected Framework. Created a workload in the Well-Architected Tool and went through the security questions | 11/26/2026 | 11/26/2026 | [Trusted Advisor Guide](https://docs.aws.amazon.com/awssupport/latest/user/trusted-advisor.html), [Well-Architected Tool Guide](https://docs.aws.amazon.com/wellarchitected/latest/userguide/intro.html) |
+| 6 | Last day: reviewed the 11 weeks, deleted all remaining test resources and finished the worklog | 11/27/2026 | 11/27/2026 | [Well-Architected Tool Guide](https://docs.aws.amazon.com/wellarchitected/latest/userguide/intro.html) |
 
 ### Week 11 Achievements:
 
-* Understood what AWS is and mastered the basic service groups: 
-  * Compute
-  * Storage
-  * Networking 
-  * Database
-  * ...
-
-* Successfully created and configured an AWS Free Tier account.
-
-* Became familiar with the AWS Management Console and learned how to find, access, and use services via the web interface.
-
-* Installed and configured AWS CLI on the computer, including:
-  * Access Key
-  * Secret Key
-  * Default Region
-  * ...
-
-* Used AWS CLI to perform basic operations such as:
-
-  * Check account & configuration information
-  * Retrieve the list of regions
-  * View EC2 service
-  * Create and manage key pairs
-  * Check information about running services
-  * ...
-
-* Acquired the ability to connect between the web interface and CLI to manage AWS resources in parallel.
-* ...
+* Understood how WAF filters HTTP requests and how Shield protects against DDoS attacks.
+* Built a web ACL with managed rule groups and a rate-based rule, then checked which requests were blocked and which were allowed.
+* Firewall Manager is what you use to apply the same security rules across many accounts.
+* Created a Cognito user pool and tested sign-up and sign-in. The key point: user pools handle login, identity pools hand out AWS credentials.
+* Set up a monthly budget with email alerts and used Cost Explorer and tags to see where the money goes.
+* Went through Trusted Advisor checks and reviewed a workload against the Security pillar in the Well-Architected Tool.
+* Finished the 11-week path, from basic compute and storage to identity, monitoring, security and cost. Cleaned up all test resources so nothing keeps charging after the internship.

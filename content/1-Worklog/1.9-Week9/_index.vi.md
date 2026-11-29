@@ -1,59 +1,32 @@
 ---
 title: "Worklog Tuần 9"
 date: 2024-01-01
-weight: 1
+weight: 9
 chapter: false
 pre: " <b> 1.9. </b> "
 ---
-{{% notice warning %}}
-⚠️ **Lưu ý:** Các thông tin dưới đây chỉ nhằm mục đích tham khảo, vui lòng **không sao chép nguyên văn** cho bài báo cáo của bạn kể cả warning này.
-{{% /notice %}}
-
 
 ### Mục tiêu tuần 9:
 
-* Kết nối, làm quen với các thành viên trong First Cloud AI Journey.
-* Hiểu dịch vụ AWS cơ bản, cách dùng console & CLI.
+* Tìm hiểu cách gom dữ liệu bảo mật về một nơi và điều tra sự cố.
+* Thử Security Lake, Detective và Macie, liên hệ với ý tưởng đề tài của nhóm.
 
 ### Các công việc cần triển khai trong tuần này:
-| Thứ | Công việc                                                                                                                                                                                   | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu                            |
-| --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------ | --------------- | ----------------------------------------- |
-| 2   | - Làm quen với các thành viên FCAJ <br> - Đọc và lưu ý các nội quy, quy định tại đơn vị thực tập                                                                                             | 11/08/2025   | 11/08/2025      |
-| 3   | - Tìm hiểu AWS và các loại dịch vụ <br>&emsp; + Compute <br>&emsp; + Storage <br>&emsp; + Networking <br>&emsp; + Database <br>&emsp; + ... <br>                                            | 12/08/2025   | 12/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 4   | - Tạo AWS Free Tier account <br> - Tìm hiểu AWS Console & AWS CLI <br> - **Thực hành:** <br>&emsp; + Tạo AWS account <br>&emsp; + Cài AWS CLI & cấu hình <br> &emsp; + Cách sử dụng AWS CLI | 13/08/2025   | 13/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 5   | - Tìm hiểu EC2 cơ bản: <br>&emsp; + Instance types <br>&emsp; + AMI <br>&emsp; + EBS <br>&emsp; + ... <br> - Các cách remote SSH vào EC2 <br> - Tìm hiểu Elastic IP   <br>                  | 14/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 6   | - **Thực hành:** <br>&emsp; + Tạo EC2 instance <br>&emsp; + Kết nối SSH <br>&emsp; + Gắn EBS volume                                                                                         | 15/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
 
+| Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
+| --- | --------- | ------------ | --------------- | -------------- |
+| 2 | Security Lake: data lake cho log bảo mật, schema OCSF, source và subscriber | 09/11/2026 | 09/11/2026 | [Security Lake User Guide](https://docs.aws.amazon.com/security-lake/latest/userguide/what-is-security-lake.html) |
+| 3 | Bật Security Lake, thêm các nguồn log của AWS và xem dữ liệu nó lưu trong S3 | 10/11/2026 | 10/11/2026 | [Security Lake User Guide](https://docs.aws.amazon.com/security-lake/latest/userguide/what-is-security-lake.html) |
+| 4 | Detective: behavior graph, entity profile; dùng để xem xét một GuardDuty finding | 11/11/2026 | 11/11/2026 | [Detective User Guide](https://docs.aws.amazon.com/detective/latest/userguide/what-is-detective.html) |
+| 5 | Macie: tìm dữ liệu nhạy cảm trong S3 bằng managed data identifier, đọc finding | 12/11/2026 | 12/11/2026 | [Macie User Guide](https://docs.aws.amazon.com/macie/latest/user/what-is-macie.html) |
+| 6 | Chạy Macie job trên bucket thử nghiệm và phác thảo quy trình điều tra dùng chung Security Lake, Detective và Macie | 13/11/2026 | 13/11/2026 | [Macie User Guide](https://docs.aws.amazon.com/macie/latest/user/what-is-macie.html) |
+| 7 | Tham dự sự kiện "Enterprise AI on AWS Cloud – From AI Prototype to Production" (09:00 – 12:00) | 14/11/2026 | 14/11/2026 | [Bài thu hoạch Event 3](../../4-eventparticipated/4.3-event3/) |
 
 ### Kết quả đạt được tuần 9:
 
-* Hiểu AWS là gì và nắm được các nhóm dịch vụ cơ bản: 
-  * Compute
-  * Storage
-  * Networking 
-  * Database
-  * ...
-
-* Đã tạo và cấu hình AWS Free Tier account thành công.
-
-* Làm quen với AWS Management Console và biết cách tìm, truy cập, sử dụng dịch vụ từ giao diện web.
-
-* Cài đặt và cấu hình AWS CLI trên máy tính bao gồm:
-  * Access Key
-  * Secret Key
-  * Region mặc định
-  * ...
-
-* Sử dụng AWS CLI để thực hiện các thao tác cơ bản như:
-
-  * Kiểm tra thông tin tài khoản & cấu hình
-  * Lấy danh sách region
-  * Xem dịch vụ EC2
-  * Tạo và quản lý key pair
-  * Kiểm tra thông tin dịch vụ đang chạy
-  * ...
-
-* Có khả năng kết nối giữa giao diện web và CLI để quản lý tài nguyên AWS song song.
-* ...
-
-
+* Hiểu Security Lake chuyển log về định dạng OCSF và lưu trong S3, để nhiều công cụ khác nhau đọc chung một nguồn dữ liệu.
+* Bật Security Lake, biết nó thu những nguồn log nào và subscriber truy cập dữ liệu ra sao.
+* Dùng Detective lần ngược từ một finding về user, role hoặc IP đứng sau nó.
+* Chạy Macie job và đọc finding về dữ liệu nhạy cảm trong bucket thử nghiệm.
+* Vẽ quy trình thu thập log, phát hiện bất thường và điều tra, dùng cho đề tài workshop của nhóm.
+* Sự kiện hôm thứ 7 cho thấy đưa AI từ prototype lên production cần chú ý những gì, nhất là bảo mật và chi phí.

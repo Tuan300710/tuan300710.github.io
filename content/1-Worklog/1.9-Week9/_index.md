@@ -1,57 +1,32 @@
 ---
 title: "Week 9 Worklog"
 date: 2024-01-01
-weight: 1
+weight: 9
 chapter: false
 pre: " <b> 1.9. </b> "
 ---
-{{% notice warning %}} 
-⚠️ **Note:** The following information is for reference purposes only. Please **do not copy verbatim** for your own report, including this warning.
-{{% /notice %}}
-
 
 ### Week 9 Objectives:
 
-* Connect and get acquainted with members of First Cloud AI Journey.
-* Understand basic AWS services, how to use the console & CLI.
+* Learn how security data is collected in one place and investigated.
+* Try Security Lake, Detective and Macie, and connect them to the idea of our team project.
 
 ### Tasks to be carried out this week:
-| Day | Task                                                                                                                                                                                                   | Start Date | Completion Date | Reference Material                        |
-| --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ---------- | --------------- | ----------------------------------------- |
-| 2   | - Get acquainted with FCAJ members <br> - Read and take note of internship unit rules and regulations                                                                                                   | 08/11/2025 | 08/11/2025      |
-| 3   | - Learn about AWS and its types of services <br>&emsp; + Compute <br>&emsp; + Storage <br>&emsp; + Networking <br>&emsp; + Database <br>&emsp; + ... <br>                                              | 08/12/2025 | 08/12/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 4   | - Create AWS Free Tier account <br> - Learn about AWS Console & AWS CLI <br> - **Practice:** <br>&emsp; + Create AWS account <br>&emsp; + Install & configure AWS CLI <br> &emsp; + How to use AWS CLI | 08/13/2025 | 08/13/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 5   | - Learn basic EC2: <br>&emsp; + Instance types <br>&emsp; + AMI <br>&emsp; + EBS <br>&emsp; + ... <br> - SSH connection methods to EC2 <br> - Learn about Elastic IP   <br>                            | 08/14/2025 | 08/15/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 6   | - **Practice:** <br>&emsp; + Launch an EC2 instance <br>&emsp; + Connect via SSH <br>&emsp; + Attach an EBS volume                                                                                     | 08/15/2025 | 08/15/2025      | <https://cloudjourney.awsstudygroup.com/> |
 
+| Day | Task | Start Date | Completion Date | Reference Material |
+| --- | ---- | ---------- | --------------- | ------------------ |
+| 2 | Security Lake: a data lake for security logs, the OCSF schema, sources and subscribers | 11/09/2026 | 11/09/2026 | [Security Lake User Guide](https://docs.aws.amazon.com/security-lake/latest/userguide/what-is-security-lake.html) |
+| 3 | Enabled Security Lake, added AWS log sources and looked at the data it stores in S3 | 11/10/2026 | 11/10/2026 | [Security Lake User Guide](https://docs.aws.amazon.com/security-lake/latest/userguide/what-is-security-lake.html) |
+| 4 | Detective: behavior graph and entity profiles; used it to look into a GuardDuty finding | 11/11/2026 | 11/11/2026 | [Detective User Guide](https://docs.aws.amazon.com/detective/latest/userguide/what-is-detective.html) |
+| 5 | Macie: finding sensitive data in S3 with managed data identifiers, reading findings | 11/12/2026 | 11/12/2026 | [Macie User Guide](https://docs.aws.amazon.com/macie/latest/user/what-is-macie.html) |
+| 6 | Ran a Macie job on a test bucket and sketched an investigation flow that uses Security Lake, Detective and Macie together | 11/13/2026 | 11/13/2026 | [Macie User Guide](https://docs.aws.amazon.com/macie/latest/user/what-is-macie.html) |
+| 7 | Attended the "Enterprise AI on AWS Cloud – From AI Prototype to Production" event (09:00 – 12:00) | 11/14/2026 | 11/14/2026 | [Event 3 report](../../4-eventparticipated/4.3-event3/) |
 
 ### Week 9 Achievements:
 
-* Understood what AWS is and mastered the basic service groups: 
-  * Compute
-  * Storage
-  * Networking 
-  * Database
-  * ...
-
-* Successfully created and configured an AWS Free Tier account.
-
-* Became familiar with the AWS Management Console and learned how to find, access, and use services via the web interface.
-
-* Installed and configured AWS CLI on the computer, including:
-  * Access Key
-  * Secret Key
-  * Default Region
-  * ...
-
-* Used AWS CLI to perform basic operations such as:
-
-  * Check account & configuration information
-  * Retrieve the list of regions
-  * View EC2 service
-  * Create and manage key pairs
-  * Check information about running services
-  * ...
-
-* Acquired the ability to connect between the web interface and CLI to manage AWS resources in parallel.
-* ...
+* Understood how Security Lake converts logs to the OCSF format and stores them in S3, so different tools can read the same data.
+* Enabled Security Lake and saw which log sources it collects and how subscribers access them.
+* Used Detective to trace a finding back to the user, role or IP address behind it.
+* Ran a Macie job and read its findings about sensitive data in my test bucket.
+* Drew a flow for collecting logs, detecting anomalies and investigating them, which we used for our team's workshop topic.
+* The Saturday event showed what it takes to move AI from a prototype to production, especially around security and cost.

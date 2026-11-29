@@ -6,121 +6,99 @@ chapter: false
 pre: " <b> 4.1. </b> "
 ---
 
-{{% notice warning %}}
-⚠️ **Note:** The information below is for reference purposes only. Please **do not copy it verbatim** into your report, including this warning.
-{{% /notice %}}
+# Event Report: “AWS Cloud and AI Day Hanoi”
 
-# Summary Report: “GenAI-powered App-DB Modernization workshop”
+### Event Information
+
+- **Event:** AWS Cloud and AI Day (Opening Keynote and breakout sessions)
+- **Date and time:** From 09:00, September 29, 2026 (keynote 09:00 – 10:15)
+- **Location:** Hanoi, Vietnam
+- **Role:** Attendee
 
 ### Event Objectives
 
-- Share best practices in modern application design
-- Introduce Domain-Driven Design (DDD) and event-driven architecture
-- Provide guidance on selecting the right compute services
-- Present AI tools to support the development lifecycle
-
-### Speakers
-
-- **Jignesh Shah** – Director, Open Source Databases
-- **Erica Liu** – Sr. GTM Specialist, AppMod
-- **Fabrianne Effendi** – Assc. Specialist SA, Serverless Amazon Web Services
+- Share the state of AI adoption among Vietnamese businesses
+- Show how Vietnamese companies run generative AI in production on AWS
+- Introduce agentic AI, AI-driven development and security tooling on AWS
 
 ### Key Highlights
 
-#### Identifying the drawbacks of legacy application architecture
+#### AI adoption in Vietnam
 
-- Long product release cycles → Lost revenue/missed opportunities  
-- Inefficient operations → Reduced productivity, higher costs  
-- Non-compliance with security regulations → Security breaches, loss of reputation  
+- **26%** of Vietnamese businesses have adopted AI
+- **75,000** businesses adopted AI for the first time in the past year
 
-#### Transitioning to modern application architecture – Microservices
+#### Security foundation
 
-Migrating to a modular system — each function is an **independent service** communicating via **events**, built on three core pillars:
+- AWS cloud infrastructure meets **143 security standards and compliance certifications**
+- A Vietnamese telecom software provider used it to move from **fragmented security** to **24/7 monitoring**
 
-- **Queue Management**: Handle asynchronous tasks  
-- **Caching Strategy**: Optimize performance  
-- **Message Handling**: Flexible inter-service communication  
+#### Customer examples
 
-#### Domain-Driven Design (DDD)
+- **Vinasoy** used generative AI on **Amazon SageMaker** and **Amazon Bedrock** to raise retail display monitoring by **over 70%** and cut out-of-stock rates by **20%**
+- **Namitek** runs an AI platform that **automates compliance** for regulated industries such as insurance
 
-- **Four-step method**: Identify domain events → arrange timeline → identify actors → define bounded contexts  
-- **Bookstore case study**: Demonstrates real-world DDD application  
-- **Context mapping**: 7 patterns for integrating bounded contexts  
+#### Techcombank – AI Frontline
 
-#### Event-Driven Architecture
+- An **AI assistant for retail relationship managers (RMs)**
+- In a 2-month pilot (May – July 2026), it gave a **15% uplift in income per RM** and about **90% positive RM feedback**
+- Lessons shared:
+  - Prioritize use cases by **ROI**
+  - Stay **flexible** with technology
+  - Invest in **workforce upskilling**
+  - Work with **partners**
+  - Keep strict **AI governance and risk management**
 
-- **3 integration patterns**: Publish/Subscribe, Point-to-point, Streaming  
-- **Benefits**: Loose coupling, scalability, resilience  
-- **Sync vs async comparison**: Understanding the trade-offs  
+#### Partner session – G-AsiaPacific
 
-#### Compute Evolution
+A three-phase roadmap to consolidate AI tools:
 
-- **Shared Responsibility Model**: EC2 → ECS → Fargate → Lambda  
-- **Serverless benefits**: No server management, auto-scaling, pay-for-value  
-- **Functions vs Containers**: Criteria for appropriate choice  
+- **Assess** (2–4 weeks)
+- **Migrate** (1–3 months)
+- **Extend** (ongoing), including custom agents on **Amazon Bedrock AgentCore**
+- Principle: **govern first, migrate smart**
 
-#### Amazon Q Developer
+#### Agenda highlights
 
-- **SDLC automation**: From planning to maintenance  
-- **Code transformation**: Java upgrade, .NET modernization  
-- **AWS Transform agents**: VMware, Mainframe, .NET migration  
+- Agentic AI for software development
+- AI-driven development lifecycle
+- **AWS Security Agent**
+- **MCP servers**
+- AI-driven root cause analysis
 
-### Key Takeaways
+### What I Learned
 
-#### Design Mindset
+#### Business value
 
-- **Business-first approach**: Always start from the business domain, not the technology  
-- **Ubiquitous language**: Importance of a shared vocabulary between business and tech teams  
-- **Bounded contexts**: Identifying and managing complexity in large systems  
+- AI creates value only when it is tied to a **clear business metric** and runs on a **secure, compliant foundation**
 
-#### Technical Architecture
+#### People and technology
 
-- **Event storming technique**: Practical method for modeling business processes  
-- Use **event-driven communication** instead of synchronous calls  
-- **Integration patterns**: When to use sync, async, pub/sub, streaming  
-- **Compute spectrum**: Criteria for choosing between VM, containers, and serverless  
+- People matter as much as technology: staff need **training** to work with AI
 
-#### Modernization Strategy
+#### Governance first
 
-- **Phased approach**: No rushing — follow a clear roadmap  
-- **7Rs framework**: Multiple modernization paths depending on the application  
-- **ROI measurement**: Cost reduction + business agility  
+- **Governance** should come before scaling AI across the organization
 
-### Applying to Work
+### Application to Work
 
-- **Apply DDD** to current projects: Event storming sessions with business teams  
-- **Refactor microservices**: Use bounded contexts to define service boundaries  
-- **Implement event-driven patterns**: Replace some sync calls with async messaging  
-- **Adopt serverless**: Pilot AWS Lambda for suitable use cases  
-- **Try Amazon Q Developer**: Integrate into the dev workflow to boost productivity  
+- **Explore AWS Security Agent** for the security direction of my workshop project
+- **Learn about MCP servers** to see how AI tools can connect to AWS services
+- **Define clear metrics** before adding AI features, so their value can be measured
+- **Plan governance early**: think about access control and risk before scaling AI
 
 ### Event Experience
 
-Attending the **“GenAI-powered App-DB Modernization”** workshop was extremely valuable, giving me a comprehensive view of modernizing applications and databases using advanced methods and tools. Key experiences included:
+The event showed me that Vietnamese companies already run AI in production with measurable results.
 
-#### Learning from highly skilled speakers
-- Experts from AWS and major tech organizations shared **best practices** in modern application design.  
-- Through real-world case studies, I gained a deeper understanding of applying **DDD** and **Event-Driven Architecture** to large projects.  
+#### Most useful content
+- The **Techcombank** talk was the most useful for me, especially its focus on **governance** and on **upskilling people**.
 
-#### Hands-on technical exposure
-- Participating in **event storming** sessions helped me visualize how to **model business processes** into domain events.  
-- Learned how to **split microservices** and define **bounded contexts** to manage large-system complexity.  
-- Understood trade-offs between **synchronous and asynchronous communication** and integration patterns like **pub/sub, point-to-point, streaming**.  
+#### Next steps
+- Learn more about **AWS Security Agent** and **MCP servers**, which relate to my security-focused workshop project
 
-#### Leveraging modern tools
-- Explored **Amazon Q Developer**, an AI tool for SDLC support from planning to maintenance.  
-- Learned to **automate code transformation** and pilot serverless with **AWS Lambda** to improve productivity.  
+#### Event photos
 
-#### Networking and discussions
-- The workshop offered opportunities to exchange ideas with experts, peers, and business teams, enhancing the **ubiquitous language** between business and tech.  
-- Real-world examples reinforced the importance of the **business-first approach** rather than focusing solely on technology.  
+![Group photo at AWS Cloud and AI Day Hanoi](/images/4-EventParticipated/4.1-Event1/event1-group-photo.png)
 
-#### Lessons learned
-- Applying DDD and event-driven patterns reduces **coupling** while improving **scalability** and **resilience**.  
-- Modernization requires a **phased approach** with **ROI measurement**; rushing the process can be risky.  
-- AI tools like Amazon Q Developer can significantly **boost productivity** when integrated into the current workflow.  
-
-#### Some event photos
-*Add your event photos here*  
-
-> Overall, the event not only provided technical knowledge but also helped me reshape my thinking about application design, system modernization, and cross-team collaboration.
+> Overall, the event showed me that AI succeeds when it is tied to business results, built on a secure foundation, governed well, and supported by people who know how to use it.

@@ -1,59 +1,32 @@
 ---
 title: "Worklog Tuần 11"
 date: 2024-01-01
-weight: 2
+weight: 11
 chapter: false
 pre: " <b> 1.11. </b> "
 ---
-{{% notice warning %}}
-⚠️ **Lưu ý:** Các thông tin dưới đây chỉ nhằm mục đích tham khảo, vui lòng **không sao chép nguyên văn** cho bài báo cáo của bạn kể cả warning này.
-{{% /notice %}}
-
 
 ### Mục tiêu tuần 11:
 
-* Kết nối, làm quen với các thành viên trong First Cloud AI Journey.
-* Hiểu dịch vụ AWS cơ bản, cách dùng console & CLI.
+* Bảo vệ ứng dụng web và quản lý đăng nhập người dùng với WAF & Shield, Firewall Manager và Cognito.
+* Kiểm soát chi phí AWS, đánh giá kiến trúc theo best practice và tổng kết kỳ thực tập.
 
 ### Các công việc cần triển khai trong tuần này:
-| Thứ | Công việc                                                                                                                                                                                   | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu                            |
-| --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------ | --------------- | ----------------------------------------- |
-| 2   | - Làm quen với các thành viên FCAJ <br> - Đọc và lưu ý các nội quy, quy định tại đơn vị thực tập                                                                                             | 11/08/2025   | 11/08/2025      |
-| 3   | - Tìm hiểu AWS và các loại dịch vụ <br>&emsp; + Compute <br>&emsp; + Storage <br>&emsp; + Networking <br>&emsp; + Database <br>&emsp; + ... <br>                                            | 12/08/2025   | 12/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 4   | - Tạo AWS Free Tier account <br> - Tìm hiểu AWS Console & AWS CLI <br> - **Thực hành:** <br>&emsp; + Tạo AWS account <br>&emsp; + Cài AWS CLI & cấu hình <br> &emsp; + Cách sử dụng AWS CLI | 13/08/2025   | 13/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 5   | - Tìm hiểu EC2 cơ bản: <br>&emsp; + Instance types <br>&emsp; + AMI <br>&emsp; + EBS <br>&emsp; + ... <br> - Các cách remote SSH vào EC2 <br> - Tìm hiểu Elastic IP   <br>                  | 14/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 6   | - **Thực hành:** <br>&emsp; + Tạo EC2 instance <br>&emsp; + Kết nối SSH <br>&emsp; + Gắn EBS volume                                                                                         | 15/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
 
+| Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
+| --- | --------- | ------------ | --------------- | -------------- |
+| 2 | AWS WAF (web ACL, managed rule group, rate-based rule) và Shield Standard so với Advanced. Tạo web ACL với managed rule và rate-based rule, xem sampled request | 23/11/2026 | 23/11/2026 | [AWS WAF Developer Guide](https://docs.aws.amazon.com/waf/latest/developerguide/what-is-aws-waf.html) |
+| 3 | Đọc về Firewall Manager. Cognito: user pool, identity pool, token; tạo user pool và đăng nhập qua hosted UI | 24/11/2026 | 24/11/2026 | [Firewall Manager Guide](https://docs.aws.amazon.com/waf/latest/developerguide/fwm-chapter.html), [Cognito Developer Guide](https://docs.aws.amazon.com/cognito/latest/developerguide/what-is-amazon-cognito.html) |
+| 4 | Billing and Cost Management: Cost Explorer, Budgets, cost allocation tag. Đặt budget hằng tháng có cảnh báo email và xem lại chi phí của mình | 25/11/2026 | 25/11/2026 | [Billing User Guide](https://docs.aws.amazon.com/cost-management/latest/userguide/what-is-costmanagement.html) |
+| 5 | Các nhóm kiểm tra của Trusted Advisor và Well-Architected Framework. Tạo workload trong Well-Architected Tool và trả lời phần câu hỏi bảo mật | 26/11/2026 | 26/11/2026 | [Trusted Advisor Guide](https://docs.aws.amazon.com/awssupport/latest/user/trusted-advisor.html), [Well-Architected Tool Guide](https://docs.aws.amazon.com/wellarchitected/latest/userguide/intro.html) |
+| 6 | Ngày cuối: ôn lại 11 tuần, xóa hết tài nguyên thử nghiệm còn sót và hoàn thiện worklog | 27/11/2026 | 27/11/2026 | [Well-Architected Tool Guide](https://docs.aws.amazon.com/wellarchitected/latest/userguide/intro.html) |
 
 ### Kết quả đạt được tuần 11:
 
-* Hiểu AWS là gì và nắm được các nhóm dịch vụ cơ bản: 
-  * Compute
-  * Storage
-  * Networking 
-  * Database
-  * ...
-
-* Đã tạo và cấu hình AWS Free Tier account thành công.
-
-* Làm quen với AWS Management Console và biết cách tìm, truy cập, sử dụng dịch vụ từ giao diện web.
-
-* Cài đặt và cấu hình AWS CLI trên máy tính bao gồm:
-  * Access Key
-  * Secret Key
-  * Region mặc định
-  * ...
-
-* Sử dụng AWS CLI để thực hiện các thao tác cơ bản như:
-
-  * Kiểm tra thông tin tài khoản & cấu hình
-  * Lấy danh sách region
-  * Xem dịch vụ EC2
-  * Tạo và quản lý key pair
-  * Kiểm tra thông tin dịch vụ đang chạy
-  * ...
-
-* Có khả năng kết nối giữa giao diện web và CLI để quản lý tài nguyên AWS song song.
-* ...
-
-
+* Hiểu WAF lọc HTTP request như thế nào và Shield chống DDoS ra sao.
+* Tạo web ACL với managed rule group và rate-based rule, sau đó xem request nào bị chặn, request nào được cho qua.
+* Firewall Manager dùng khi cần áp cùng một bộ luật bảo mật cho nhiều tài khoản.
+* Tạo Cognito user pool, thử đăng ký và đăng nhập. Điểm cần nhớ: user pool lo việc đăng nhập, identity pool cấp AWS credential.
+* Đặt budget hằng tháng có cảnh báo email, dùng Cost Explorer và tag để biết tiền đang tiêu vào đâu.
+* Xem các kiểm tra của Trusted Advisor và đánh giá một workload theo trụ cột Security trong Well-Architected Tool.
+* Hoàn thành lộ trình 11 tuần, từ compute, storage cơ bản đến định danh, giám sát, bảo mật và chi phí. Dọn sạch tài nguyên thử nghiệm để không còn gì bị tính phí sau kỳ thực tập.

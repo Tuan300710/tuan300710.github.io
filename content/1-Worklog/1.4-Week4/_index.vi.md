@@ -1,59 +1,30 @@
 ---
 title: "Worklog Tuần 4"
 date: 2024-01-01
-weight: 1
+weight: 4
 chapter: false
 pre: " <b> 1.4. </b> "
 ---
-{{% notice warning %}}
-⚠️ **Lưu ý:** Các thông tin dưới đây chỉ nhằm mục đích tham khảo, vui lòng **không sao chép nguyên văn** cho bài báo cáo của bạn kể cả warning này.
-{{% /notice %}}
-
 
 ### Mục tiêu tuần 4:
 
-* Kết nối, làm quen với các thành viên trong First Cloud AI Journey.
-* Hiểu dịch vụ AWS cơ bản, cách dùng console & CLI.
+* Tìm hiểu các lựa chọn compute ngoài EC2: serverless function, hosting đơn giản và nền tảng ứng dụng được quản lý.
+* Triển khai thử một ứng dụng nhỏ với Lambda, Lightsail và Elastic Beanstalk để so sánh thực tế.
 
 ### Các công việc cần triển khai trong tuần này:
-| Thứ | Công việc                                                                                                                                                                                   | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu                            |
-| --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------ | --------------- | ----------------------------------------- |
-| 2   | - Làm quen với các thành viên FCAJ <br> - Đọc và lưu ý các nội quy, quy định tại đơn vị thực tập                                                                                             | 11/08/2025   | 11/08/2025      |
-| 3   | - Tìm hiểu AWS và các loại dịch vụ <br>&emsp; + Compute <br>&emsp; + Storage <br>&emsp; + Networking <br>&emsp; + Database <br>&emsp; + ... <br>                                            | 12/08/2025   | 12/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 4   | - Tạo AWS Free Tier account <br> - Tìm hiểu AWS Console & AWS CLI <br> - **Thực hành:** <br>&emsp; + Tạo AWS account <br>&emsp; + Cài AWS CLI & cấu hình <br> &emsp; + Cách sử dụng AWS CLI | 13/08/2025   | 13/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 5   | - Tìm hiểu EC2 cơ bản: <br>&emsp; + Instance types <br>&emsp; + AMI <br>&emsp; + EBS <br>&emsp; + ... <br> - Các cách remote SSH vào EC2 <br> - Tìm hiểu Elastic IP   <br>                  | 14/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 6   | - **Thực hành:** <br>&emsp; + Tạo EC2 instance <br>&emsp; + Kết nối SSH <br>&emsp; + Gắn EBS volume                                                                                         | 15/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
 
+| Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
+| --- | --------- | ------------ | --------------- | -------------- |
+| 2 | Cách Lambda hoạt động: mô hình thực thi, trigger, memory và timeout, execution role, cách tính giá | 05/10/2026 | 05/10/2026 | [Lambda Developer Guide](https://docs.aws.amazon.com/lambda/latest/dg/welcome.html) |
+| 3 | Viết một function Python nhỏ, chạy thử, gắn vào sự kiện upload lên S3 rồi kiểm tra log | 06/10/2026 | 06/10/2026 | [Lambda S3 trigger tutorial](https://docs.aws.amazon.com/lambda/latest/dg/with-s3-example.html) |
+| 4 | Đọc về Lightsail (instance, blueprint, static IP, firewall) và Elastic Beanstalk (application, environment, deployment policy) | 07/10/2026 | 07/10/2026 | [Lightsail User Guide](https://docs.aws.amazon.com/lightsail/latest/userguide/what-is-amazon-lightsail.html), [Elastic Beanstalk Developer Guide](https://docs.aws.amazon.com/elasticbeanstalk/latest/dg/Welcome.html) |
+| 5 | Triển khai web app mẫu trên cả Lightsail và Elastic Beanstalk, sau đó so sánh EC2, Lambda, Lightsail và Beanstalk | 08/10/2026 | 09/10/2026 | [Elastic Beanstalk Developer Guide](https://docs.aws.amazon.com/elasticbeanstalk/latest/dg/Welcome.html) |
 
 ### Kết quả đạt được tuần 4:
 
-* Hiểu AWS là gì và nắm được các nhóm dịch vụ cơ bản: 
-  * Compute
-  * Storage
-  * Networking 
-  * Database
-  * ...
-
-* Đã tạo và cấu hình AWS Free Tier account thành công.
-
-* Làm quen với AWS Management Console và biết cách tìm, truy cập, sử dụng dịch vụ từ giao diện web.
-
-* Cài đặt và cấu hình AWS CLI trên máy tính bao gồm:
-  * Access Key
-  * Secret Key
-  * Region mặc định
-  * ...
-
-* Sử dụng AWS CLI để thực hiện các thao tác cơ bản như:
-
-  * Kiểm tra thông tin tài khoản & cấu hình
-  * Lấy danh sách region
-  * Xem dịch vụ EC2
-  * Tạo và quản lý key pair
-  * Kiểm tra thông tin dịch vụ đang chạy
-  * ...
-
-* Có khả năng kết nối giữa giao diện web và CLI để quản lý tài nguyên AWS song song.
-* ...
-
-
+* Hiểu khi nào nên dùng Lambda thay cho EC2: các tác vụ ngắn, chạy theo sự kiện, không muốn tự quản lý server.
+* Tạo Lambda function với execution role riêng, chỉnh memory, timeout và biến môi trường.
+* Giờ cứ upload file lên S3 là function tự chạy, kết quả xem được trong log.
+* Tạo Lightsail instance, gắn static IP và đặt firewall. Đây là lựa chọn đơn giản nhất cho một website nhỏ.
+* Deploy app mẫu bằng Elastic Beanstalk và thấy nó tự lo environment, deployment policy.
+* So sánh nhanh theo cách mình hiểu: EC2 kiểm soát nhiều nhất, Lightsail dễ dùng nhất, Beanstalk deploy hộ ứng dụng, còn Lambda không cần server nhưng bị giới hạn thời gian chạy và bộ nhớ.
